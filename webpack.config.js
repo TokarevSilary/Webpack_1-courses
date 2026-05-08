@@ -9,7 +9,7 @@ module.exports = {
 		entry : './src/index.js',
 		plugins: [
 			new HTMLWebpackPlugin({
-			template: './index.html',
+			template: './src/index.html',
 		}),
 
 			new MiniCssExtractPlugin({
